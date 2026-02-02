@@ -8,7 +8,11 @@ import (
 	"github.com/go-chi/chi/v5"
 	"github.com/go-chi/cors"
 	"net/http"
+	"github.com/mahoutsuka/rssagg/internal/database"
 )
+type apiConfig struct{
+	DB *database.Queries
+}
 
 func main() {
 	godotenv.Load(".env")
